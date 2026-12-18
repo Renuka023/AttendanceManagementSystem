@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="AttendanceEase.Application/AttendanceEase.Application.csproj" />
+  <Project Path="AttendanceEase.Domain/AttendanceEase.Domain.csproj" />
+  <Project Path="AttendanceEase.Infrastructure/AttendanceEase.Infrastructure.csproj" />
+  <Project Path="AttendanceEase.WebApi/AttendanceEase.WebApi.csproj" />
+</Solution>
